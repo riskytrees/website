@@ -98,6 +98,12 @@
 
   setCompanyOpen(false);
 
+  window.addEventListener('resize', function() {
+    if (window.matchMedia('(min-width: 768px)').matches && isOpen) {
+      setMenuOpen(false, false);
+    }
+  });
+
   toggles.forEach(function(toggle) {
     toggle.addEventListener('click', function() {
       activeToggle = toggle;
