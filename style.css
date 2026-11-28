@@ -1,30 +1,63 @@
 body {
   font-family: "Open Sans", "Arial", sans-serif;
-  color:#FFF;
-margin-top:7rem;
-      height:100%;
-      width:100%;
-      text-align: center;
-      background-color:#000;
-      background-image: url('background.png');
-      background-size:cover;
-
+  color: #FFF;
+  margin: 0;
+  background-color: #000;
+  background-image: url('background.png');
+  background-size: cover;
+  background-attachment: fixed;
+  line-height: 1.6;
 }
 
-h1 {
-  z-index:100;
-  position:relative;
+a {
+  color: #8fd694;
 }
-#container{
-  z-index:100!important;
-  position: relative;
-  align-content:center;
-  text-align:center;
-  top:auto;
-  right:auto;
-}
-#logo_image {
-  width:35vw;
-  min-width:300px;
 
+header, footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+header .brand img {
+  width: 12rem;
+  max-width: 60vw;
+}
+
+nav a {
+  margin: 0 0.75rem;
+  color: #FFF;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 3rem;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+}
+
+main table {
+  border-collapse: collapse;
+  max-width: 100%;
+}
+
+main td, main th {
+  border: 1px solid #555;
+  padding: 0.4rem 0.6rem;
+}
+
+main pre {
+  overflow-x: auto;
+}
+
+footer p {
+  margin: 0.25rem 0;
 }
